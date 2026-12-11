@@ -108,6 +108,7 @@
 - [There is only the present](life-and-happiness/there-is-only-the-present.md)
 - [Follow your curiosity (lifelong learning)](life-and-happiness/follow-your-curiosity.md)
 - [Choose what to give a f*ck about](life-and-happiness/choose-what-to-give-a-fuck-about.md)
+- [Nothing is personal](life-and-happiness/nothing-is-personal.md)
 
 ## Health
 
