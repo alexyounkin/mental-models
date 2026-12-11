@@ -8,4 +8,4 @@ Dr. Happiness, Dr. Diet, Dr. Quiet, and Dr. Movement. When something is off, che
 - Dr. Quiet: are you sleeping and resting enough?
 - Dr. Movement: are you moving every day?
 
-Source: Paul Chek. See the [C.H.E.K Institute](https://chekinstitute.com/about-the-c-h-e-k-institute/).
+Source: Paul Chek. See the [C.H.E.K Institute](https://chekinstitute.com/about-the-c-h-e-k-institute/). Not medical advice.

@@ -2,7 +2,7 @@
 
 Be a lifelong learner. Read what you love, and follow your curiosity from one book to the next. You don't need to read every page. Skim and jump around to find the golden nuggets, and let them spark your own thoughts and ideas.
 
-Charlie Munger: "In my whole life, I have known no wise people (over a broad subject matter area) who didn't read all the time—none, zero."
+Charlie Munger: "In my whole life, I have known no wise people (over a broad subject matter area) who didn't read all the time—none. Zero."
 
 ## How to use it
 - Naval's rule: read what you love, and keep at it until you love reading itself. You need no other reason.

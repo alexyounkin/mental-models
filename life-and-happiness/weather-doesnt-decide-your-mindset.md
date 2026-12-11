@@ -2,7 +2,7 @@
 
 Rain isn't a bad day. It just is. The weather is outside your control, so it doesn't get to set your mood. You decide how you feel about it.
 
-Epictetus said it first: "Men are disturbed, not by things, but by the principles and notions which they form concerning things." Shakespeare's Hamlet says it too: "There is nothing either good or bad, but thinking makes it so."
+Epictetus said it first: "Men are disturbed, not by things, but by the principles and notions which they form concerning things." Shakespeare's Hamlet says the same: nothing is good or bad until your thinking makes it so.
 
 ## How to use it
 - When you catch yourself saying "it's a bad day" because of rain or cold, stop. Rain doesn't equal bad. It just is.

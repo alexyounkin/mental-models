@@ -131,6 +131,10 @@ In the end, these are words on a screen meant to trigger something useful. What 
 - [The core 4 supplements](health/the-core-4-supplements.md)
 - [The right friends](health/the-right-friends.md)
 
+## Disclaimer
+
+The health and markets notes are my own views and experience. They are not medical or financial advice.
+
 ## License
 
 Text is licensed under [CC BY 4.0](LICENSE), and any code under [MIT](LICENSE-CODE). Quotes and ideas from other people stay with their owners and are credited in each file.

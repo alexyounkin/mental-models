@@ -9,4 +9,4 @@ Unaware → problem-aware → solution-aware → product-aware → most aware. W
 - Product-aware: give proof and the offer.
 - Most aware: give the deal and the button.
 
-Source: Eugene Schwartz, Breakthrough Advertising (1966).
+Source: Eugene Schwartz, [Breakthrough Advertising](https://breakthroughadvertisingbook.com/the-five-states-of-awareness-the-key-to-marketing-that-actually-works/) (1966).
