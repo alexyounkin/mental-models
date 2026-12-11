@@ -12,3 +12,4 @@ A desire can be big, or as small as you want it to be. It can be wanting it to b
 - When a new shiny idea shows up, write it down and park it. Finish what you started.
 
 Source: Naval Ravikant, ["Every Desire Is a Chosen Unhappiness"](https://www.navalmanack.com/almanack-of-naval-ravikant/every-desire-is-a-chosen-unhappiness), in The Almanack of Naval Ravikant.
+Related: [envy](envy.md).

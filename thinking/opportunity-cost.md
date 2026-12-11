@@ -8,3 +8,4 @@ The true cost of a choice is the best thing you give up. Saying yes to one proje
 - Use your best current option as the bar every new idea must beat.
 
 Source: Charlie Munger, who said smart people decide based on opportunity costs (Berkshire Hathaway annual meeting, 2003). [Collected Munger quotes](https://www.gurufocus.com/news/2132460/charlie-munger-quotes-about-life-money-and-opportunities).
+Related: [tradeoffs, not solutions](tradeoffs-not-solutions.md).

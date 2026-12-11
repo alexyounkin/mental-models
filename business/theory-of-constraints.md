@@ -9,3 +9,4 @@ A system moves only as fast as its slowest step. Find it, fix it, repeat. Speedi
 - When it stops being the slowest, find the new one.
 
 Source: Eliyahu Goldratt, [The Goal](https://www.tocinstitute.org/the-goal-summary.html) (1984).
+Related: [constraint diagnosis](constraint-diagnosis.md), Alex Hormozi's business version with the five M's, and [outcome, then constraint](../ai/outcome-then-constraint.md), which applies it to AI.

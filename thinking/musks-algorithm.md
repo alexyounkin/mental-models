@@ -10,3 +10,4 @@ Question the requirement, delete, simplify, speed up, then automate, in that ord
 5. Automate last.
 
 Source: Walter Isaacson, Elon Musk (2023), as covered by David Senra on Founders, ["How Elon Works"](https://youtu.be/aStHTTPxlis).
+Related: [simplify, then automate](../ai/simplify-then-automate.md), the same order applied to AI.

@@ -8,3 +8,4 @@ Paul Chek's six principles: thoughts, breathing, hydration, nutrition, sleep, an
 - Keep it simple: one change at a time.
 
 Source: Paul Chek's six foundation principles, How to Eat, Move and Be Healthy! (2004). See also his [Big 6 podcast episode](https://paulchek.com/blog/podcast-episodes/episode-320-paul-chek-the-big-6-for-body-mind-health-today/). Not medical advice.
+Related: [the four doctors](the-four-doctors.md), Chek's shorter version.

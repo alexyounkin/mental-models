@@ -8,3 +8,4 @@ Munger: "The world is not driven by greed. It's driven by envy." Munger also cal
 - Compare yourself to who you were last year instead.
 
 Source: Charlie Munger at the Daily Journal annual meeting, 2022, reported by [CNBC](https://www.cnbc.com/make-it/2022/12/10/billionaire-charlie-munger-world-is-driven-by-envy-not-greed.html). The "no fun" point: [Munger Archive, quotes on envy](https://mungerarchive.com/quotes/envy/). Envy vs jealousy: Rolf Dobelli, The Art of Thinking Clearly, chapter "Build Your Own Castle: Envy".
+Related: [the desire loop and shiny objects](desire-loop-and-shiny-objects.md).

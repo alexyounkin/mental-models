@@ -8,3 +8,4 @@ Makers need long blocks. Managers run on meetings. One meeting in the middle of 
 - Ask makers before you put something on their calendar.
 
 Source: Paul Graham, ["Maker's Schedule, Manager's Schedule"](https://paulgraham.com/makersschedule.html) (2009).
+Related: [light vs deep work blocks](light-vs-deep-work-blocks.md).

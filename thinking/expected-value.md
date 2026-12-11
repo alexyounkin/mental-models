@@ -9,3 +9,4 @@ Chance × payoff, counted over 100 tries, not one. A bet can lose most of the ti
 - Skip any bet where one loss puts you out of the game, whatever the math says.
 
 Source: probability theory. Annie Duke's [Thinking in Bets](https://www.annieduke.com/books/) (2018) applies it to everyday decisions.
+Related: [distribution of probable outcomes](distribution-of-probable-outcomes.md).
