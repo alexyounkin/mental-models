@@ -1,6 +1,6 @@
 # Crypto is a greater fool game
 
-Crypto is mostly sentiment-driven. Some macro matters, but there are few real fundamentals, so I follow the trend and protect the downside. There's a lot of crap, so be careful.
+Crypto is mostly sentiment-driven. Some macro matters, but there are few real fundamentals, so I follow the trend and protect the downside. There's a lot of crap, and many coins go to zero, so be careful and size small.
 
 ## How to use it
 - Size positions so a big drop doesn't hurt your life.

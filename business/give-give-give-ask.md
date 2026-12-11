@@ -7,4 +7,4 @@ Give value many times before you ask. Each free post, tip, or answer builds trus
 - Ask for the sale far less often than you give.
 - Make each ask fit the platform and the moment.
 
-Source: Gary Vaynerchuk, Jab, Jab, Jab, Right Hook (2013).
+Source: Gary Vaynerchuk, [Jab, Jab, Jab, Right Hook](https://garyvaynerchuk.com/books/) (2013).

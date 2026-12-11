@@ -1,6 +1,6 @@
 # The core 4 supplements
 
-Creatine, a multivitamin, omega-3s, and magnesium. The foundational stack you can't go wrong with. Food comes first. These fill the common gaps.
+Creatine, a multivitamin, omega-3s, and magnesium. My foundational stack. Food comes first. These fill the common gaps.
 
 ## How to use it
 - Start with the four, not a cabinet of pills.

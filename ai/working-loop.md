@@ -1,6 +1,6 @@
 # The working loop
 
-Goal → context → review → save what you learned, every time. Most bad AI output comes from missing context or an unclear ask, not a weak model. The save step is what makes the next run better than this one.
+Goal → context → review → save what you learned, every time. When output is bad, check the context and the ask before you blame the model. The save step is what makes the next run better than this one.
 
 ## How to use it
 - Goal: say what you want back and what done looks like.

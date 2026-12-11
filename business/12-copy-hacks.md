@@ -1,6 +1,6 @@
 # 12 copy hacks
 
-Small writing rules that make copy clearer and more persuasive. The headline does most of the work. Most of the rest is about proof, clarity, and a clear next step.
+Small writing rules that make copy clearer and more persuasive. The headline does most of the work. The rest is proof and one clear next step.
 
 ## How to use it
 - Put most of your effort into the headline.

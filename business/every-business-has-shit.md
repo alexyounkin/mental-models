@@ -5,6 +5,6 @@ Every path has problems. Pick the problems you can live with. Mark Manson asks w
 ## How to use it
 - For each option, list the bad parts you'd face every week.
 - Pick the one whose bad parts you can stand for years.
-- Stop looking for the business with no problems. It doesn't exist.
+- Stop looking for a business with no problems.
 
 Source: Mark Manson, ["7 Strange Questions That Help You Find Your Life Purpose"](https://markmanson.net/life-purpose). Alex Hormozi makes the same point about business.

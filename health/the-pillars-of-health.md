@@ -1,6 +1,6 @@
 # The pillars of health
 
-Health is simple: thoughts, breathing, hydration, nutrition, sleep, and movement. In my words: sleep and recovery, mindset (happiness and stress), being active, and what you eat. Get the basics right before you chase anything fancy.
+Paul Chek's six principles: thoughts, breathing, hydration, nutrition, sleep, and movement. In my words: sleep and recovery, mindset (happiness and stress), being active, and what you eat. Get the basics right before you chase anything fancy.
 
 ## How to use it
 - Rate each pillar 1 to 10 this week.

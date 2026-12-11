@@ -1,6 +1,6 @@
 # Six skills of the agentic era
 
-Six skills that get more valuable as AI gets better: agent operators, distribution marketers, robotics builders, curators, builder-distributors, and in-person community builders. None needs a degree. Each one sits where AI still needs a person to connect the pieces.
+Six skills that get more valuable as AI gets better: agent operators, distribution marketers, robotics builders, curators, builder-distributors, and in-person community builders. None needs a degree. In each one, a person still connects the AI's work to buyers, hardware, or a room of people.
 
 ## How to use it
 - Pick one skill and get good at it. Two together is rare.

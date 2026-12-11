@@ -1,6 +1,6 @@
 # The four doctors
 
-Dr. Happiness, Dr. Diet, Dr. Quiet, and Dr. Movement. When something is off, check which doctor you have not been seeing. Most problems trace back to one of the four.
+Dr. Happiness, Dr. Diet, Dr. Quiet, and Dr. Movement. When something is off, check which doctor you have not been seeing. Chek's claim: most problems trace back to one of the four.
 
 ## How to use it
 - Dr. Happiness: are you doing things you enjoy, with people you like?

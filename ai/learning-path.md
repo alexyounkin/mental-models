@@ -1,6 +1,6 @@
 # Learning path
 
-The order a beginner learns all of this. Understand first, then do one task well, then map the work, then let it compound. Each step hands off to the next.
+The order a beginner learns all of this. Understand first, then do one task well, then map the work, then let it compound.
 
 ## How to use it
 1. Understand: the basic terms, then [model, context, user, output](model-context-user-output.md), then [the four outcomes](the-four-outcomes.md) and [the constraint](outcome-then-constraint.md).

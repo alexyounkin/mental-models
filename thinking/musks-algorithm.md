@@ -1,6 +1,6 @@
 # Musk's algorithm
 
-Question the requirement, delete, simplify, speed up, then automate, in that order. Most waste comes from doing these out of order, like automating a step that should not exist. Each requirement should have a person's name on it, not a department's.
+Question the requirement, delete, simplify, speed up, then automate, in that order. The common mistake is doing them out of order, like automating a step that should not exist. Each requirement should have a person's name on it, not a department's.
 
 ## How to use it
 1. Question every requirement. Ask who asked for it.

@@ -1,6 +1,6 @@
 # Long-term games with long-term people
 
-All big returns come from compounding with the same people over years. Naval: "Play long-term games with long-term people." Trust built over years lets you move faster and do bigger things together.
+Naval: "Play long-term games with long-term people." In his words, all returns in life come from compound interest in long-term games. Trust built over years lets you move faster and do bigger things together.
 
 ## How to use it
 - Pick partners you'd want to work with for ten years.

@@ -1,6 +1,6 @@
 # Desire loop and shiny objects
 
-Each desire is a contract to be unhappy until you get it. A new goal brings a short burst of joy when you reach it, then a new desire takes its place. Shiny object syndrome is this loop on repeat: chasing each new idea before the last one pays off.
+Naval: "Desire is a contract you make with yourself to be unhappy until you get what you want." A new goal brings a short burst of joy when you reach it, then a new desire takes its place. Shiny object syndrome is this loop on repeat: chasing each new idea before the last one pays off.
 
 ## How to use it
 - Before a new goal, ask: am I willing to be unhappy until I get this?

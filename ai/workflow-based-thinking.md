@@ -1,6 +1,6 @@
 # Workflow-based thinking
 
-Split jobs into small actions, not roles. Agents do actions, not job titles. "Hire an editor" is a role. One video is a chain of actions: idea, trend research, ranking what works, script, edit, post.
+Split each job into the small actions an agent can do. "Hire an editor" is a role. One video is a chain of actions: idea, trend research, ranking what works, script, edit, post.
 
 ## How to use it
 - Pick one function and list every action in it, at the smallest useful level.

@@ -1,6 +1,6 @@
 # Happiness is a skill you train
 
-Happiness is not luck or a result you wait for. You build it with practice, like fitness. Small habits, done every day, change your default state.
+Happiness is not luck or a result you wait for. You build it with practice, like fitness. Daily practice moves your default mood.
 
 ## How to use it
 - Pick one daily practice: a walk, a short meditation, writing down what went well.
