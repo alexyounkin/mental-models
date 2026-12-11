@@ -105,6 +105,7 @@
 - [Long-term games with long-term people](life-and-happiness/long-term-games-with-long-term-people.md)
 - [Weather doesn't decide your mindset](life-and-happiness/weather-doesnt-decide-your-mindset.md)
 - [There is only the present](life-and-happiness/there-is-only-the-present.md)
+- [Follow your curiosity (lifelong learning)](life-and-happiness/follow-your-curiosity.md)
 
 ## Health
 
