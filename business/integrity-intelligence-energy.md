@@ -11,4 +11,4 @@ Warren Buffett (1994): "You look for three qualities: integrity, intelligence an
 - Energy: will they do the work? The world is full of smart, lazy people.
 - Pick well at the start. See [you can't change people](you-cant-change-people.md) and [long-term games with long-term people](../life-and-happiness/long-term-games-with-long-term-people.md).
 
-Source: Warren Buffett, talk at Columbia Business School, quoted in the Omaha World-Herald (January 1994). Buffett said "somebody once said" it. See [Quote Investigator](https://quoteinvestigator.com/2023/05/13/three-qualities/). Naval Ravikant repeats it in ["Pick Partners With Intelligence, Energy, and Integrity"](https://nav.al/intelligence-energy-integrity).
+Source: Warren Buffett, talk at Columbia Business School, quoted in the Omaha World-Herald (January 1994). Buffett said "somebody once said" it. See [Quote Investigator](https://quoteinvestigator.com/2023/05/13/three-qualities/). Naval Ravikant repeats it in ["Pick Partners With Intelligence, Energy and Integrity"](https://nav.al/intelligence-energy-integrity).
