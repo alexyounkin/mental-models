@@ -81,6 +81,7 @@
 - [Maker's vs manager's schedule](business/makers-vs-managers-schedule.md)
 - [Light vs deep work blocks](business/light-vs-deep-work-blocks.md)
 - [Every business has shit](business/every-business-has-shit.md)
+- [Speed and fast feedback loops](business/speed-and-fast-feedback-loops.md)
 
 ## Markets
 
