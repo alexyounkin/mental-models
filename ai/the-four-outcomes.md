@@ -7,5 +7,3 @@ Every AI project picks one result first: make money, save money, save time, or i
 - Write the measure with a unit: minutes per proposal, errors per 100 orders, cost per month.
 - Write today's number from real recent cases, so you can compare after the change.
 - Count review time as work. A 40-minute task that becomes 12 minutes of drafting and 10 of review saved 18 minutes, not 28.
-
-Source: my own idea.

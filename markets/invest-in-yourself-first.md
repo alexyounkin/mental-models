@@ -7,4 +7,4 @@ Investing starts with your time, energy, attention, and money, put into what imp
 - Spend on that first: a course, a coach, a tool, time to practice.
 - Treat your attention as capital. Notice what it goes into each day.
 
-Source: my own idea. Not financial advice.
+Not financial advice.

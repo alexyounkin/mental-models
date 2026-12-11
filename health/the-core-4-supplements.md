@@ -7,4 +7,4 @@ Creatine, a multivitamin, omega-3s, and magnesium. My foundational stack. Food c
 - Take them at the same time each day, so you don't forget.
 - Talk to a doctor if you take medication or have a health condition.
 
-Source: my own stack. Not medical advice.
+Not medical advice.

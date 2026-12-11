@@ -7,5 +7,3 @@ Give an agent more freedom only after it shows good results. Decide this one act
 - A real fix changes a fact, price, date, promise, or recipient. Rewording a sentence doesn't count.
 - Some actions never run alone: moving money, prices, legal matters, deleting things.
 - Take freedom back after any real fix, or when its model, prompt, or sources change.
-
-Source: my own idea.

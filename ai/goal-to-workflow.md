@@ -7,5 +7,3 @@
 - Steps: what happens in order, including review and handoff.
 - Done: the exact thing that exists at the end, such as a draft in the rep's review queue.
 - Checks: how you will judge it correct, what needs approval, and what stops the job.
-
-Source: my own idea.

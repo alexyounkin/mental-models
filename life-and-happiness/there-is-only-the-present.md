@@ -10,4 +10,4 @@ So be happy with what is right now. Don't wish things were different. Smile.
 - When you catch yourself wishing things were different, stop and smile.
 - Use [pure awareness and noting](pure-awareness-noting.md): note "past" or "future" and return to the breath.
 
-Source: my framing of an old idea. It is close to Eckhart Tolle, [The Power of Now](https://en.wikipedia.org/wiki/The_Power_of_Now) (1997), and Naval Ravikant, ["Happiness Is Learned"](https://www.navalmanack.com/almanack-of-naval-ravikant/happiness-is-learned), in The Almanack of Naval Ravikant.
+Related: Eckhart Tolle, [The Power of Now](https://en.wikipedia.org/wiki/The_Power_of_Now) (1997), and Naval Ravikant, ["Happiness Is Learned"](https://www.navalmanack.com/almanack-of-naval-ravikant/happiness-is-learned), in The Almanack of Naval Ravikant.

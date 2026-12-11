@@ -19,7 +19,7 @@ Each file has:
 1. `# Name`
 2. What it is: 2 to 4 plain sentences.
 3. `## How to use it`: 2 to 5 bullets or a short example.
-4. `Source:` one line. Name the creator and link a public source (book, talk, video, paper), or write "my own idea".
+4. `Source:` one line, only when the idea comes from someone else. Name the creator and link a public source (book, talk, video, paper). Leave it out for my own ideas; when one of mine builds on an outside idea, credit it with a `Related:` line.
 
 ## Rules for edits
 - Keep files short and in plain words. No filler or hype words.

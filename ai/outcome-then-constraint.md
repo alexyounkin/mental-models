@@ -8,4 +8,4 @@ After you pick the outcome, find the one thing that limits it. AI goes at that c
 - Try the smallest fix first. Removing a step or naming an owner often beats building an automation.
 - Example: a business asks for an AI lead tool, but proposals wait days for the founder to sign off. The constraint is the sign-off, not the leads.
 
-Source: my own idea. The constraint part follows Alex Hormozi's [constraint diagnosis](../business/constraint-diagnosis.md).
+Related: the constraint part follows Alex Hormozi's [constraint diagnosis](../business/constraint-diagnosis.md).

@@ -7,4 +7,4 @@ Taping my mouth at night was a big personal improvement to my sleep. It keeps me
 - Use tape made for the purpose, not office tape.
 - Talk to a doctor first if you have trouble breathing through your nose, or sleep apnea.
 
-Source: my own experience. Not medical advice.
+Not medical advice.

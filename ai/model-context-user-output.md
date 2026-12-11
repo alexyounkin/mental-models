@@ -7,5 +7,3 @@ When a result is bad, find which of the four caused it. Model: can it do this ki
 - Name the defect exactly. "Used the old price" beats "the answer was bad."
 - Change one cause at a time, then rerun the failed case and a few normal ones.
 - Save the fix where it belongs: in the source, the brief, or the check.
-
-Source: my own idea.

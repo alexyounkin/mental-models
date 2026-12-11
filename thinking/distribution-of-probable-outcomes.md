@@ -8,5 +8,3 @@ Think in the full curve of outcomes, not one forecast. Know your left-tail and r
 - Keep the setup that gives you a shot at the right tail.
 - Use it for markets and for life: be ready to still do the work well on a left-tail day.
 - Judge a decision by what you knew and the range of outcomes that could happen, not only by the result.
-
-Source: my own idea.

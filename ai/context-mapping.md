@@ -8,4 +8,4 @@ Put every piece of context in a clear place, so agents know where to look and yo
 - Keep a short map file at the top that says where things live.
 - Or keep everything in one database that agents can read. Pete Koomen says read-only access to YC's one database was the first big unlock for its internal agents.
 
-Source: my own framing. Method: Jake Van Clief and David McDermott, ["Interpretable Context Methodology: Folder Structure as Agentic Architecture"](https://arxiv.org/abs/2603.16021) (2026). The database point: Pete Koomen on Y Combinator's Lightcone podcast, ["Inside YC's AI Playbook"](https://www.youtube.com/watch?v=B246K_G7mHU).
+Source: method from Jake Van Clief and David McDermott, ["Interpretable Context Methodology: Folder Structure as Agentic Architecture"](https://arxiv.org/abs/2603.16021) (2026). The database point: Pete Koomen on Y Combinator's Lightcone podcast, ["Inside YC's AI Playbook"](https://www.youtube.com/watch?v=B246K_G7mHU).

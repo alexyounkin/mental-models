@@ -7,4 +7,4 @@ To predict what people do, look at what they are paid or rewarded for. Charlie M
 - Look for gaps: a sales rep paid on signed deals, not on customers who stay.
 - Change the reward, not the speech.
 
-Source: my own idea, with Charlie Munger, ["The Psychology of Human Misjudgment"](https://fs.blog/great-talks/psychology-human-misjudgment/) (1995).
+Related: Charlie Munger, ["The Psychology of Human Misjudgment"](https://fs.blog/great-talks/psychology-human-misjudgment/) (1995).

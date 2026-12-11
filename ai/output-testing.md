@@ -6,5 +6,3 @@ Build several real versions, compare them side by side, then pick. You can't jud
 - Make each version real and different, not three small variations of one idea.
 - Put them on one page next to what you have now, with a short label for each.
 - Pick one, or mix parts. Only then change the source files.
-
-Source: my own idea.

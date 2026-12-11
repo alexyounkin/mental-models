@@ -8,4 +8,4 @@ Different goals need different levers. For weight, it is calories in, calories o
 - Body composition: raise protein, and train.
 - How you feel: eat more whole foods, fruit, and vegetables.
 
-Source: my own idea. Not medical advice.
+Not medical advice.

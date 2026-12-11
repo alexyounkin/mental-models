@@ -8,4 +8,6 @@ Markets are impossible to predict, so I follow a system with rules instead of op
 - Sidestep the big drawdowns: cut off your left tail. Avoiding the big losses matters more than catching every move.
 - Not against buy and hold: I still hold a few companies I'm bullish on for the long term.
 
-Source: my own idea. Not financial advice. See also [distribution of probable outcomes](../thinking/distribution-of-probable-outcomes.md).
+Not financial advice.
+
+Related: [distribution of probable outcomes](../thinking/distribution-of-probable-outcomes.md).

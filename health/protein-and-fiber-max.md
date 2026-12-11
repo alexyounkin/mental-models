@@ -7,4 +7,4 @@ What I personally do: hit a high protein and fiber target every day. It keeps me
 - Build each meal around a protein, then add fiber: beans, vegetables, fruit, whole grains.
 - Track it for a few weeks until it becomes automatic.
 
-Source: my own habit. Not medical advice.
+Not medical advice.

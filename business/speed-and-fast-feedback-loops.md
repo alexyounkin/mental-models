@@ -9,4 +9,4 @@ Take action. Speed wins because faster iterations give you more feedback loops, 
 - Save what each loop taught you. See [the working loop](../ai/working-loop.md).
 - Once one version works, scale it. See [nail it, then scale it](../ai/nail-it-then-scale-it.md).
 
-Source: my own idea. Related: Eric Ries, [Build-Measure-Learn](https://theleanstartup.com/principles), in The Lean Startup (2011).
+Related: Eric Ries, [Build-Measure-Learn](https://theleanstartup.com/principles), in The Lean Startup (2011).

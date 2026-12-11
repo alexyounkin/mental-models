@@ -9,5 +9,3 @@ The order a beginner learns all of this. Understand first, then do one task well
 4. Compound: organize what you saved ([context mapping](context-mapping.md)), keep it running, and make it a habit ([Atomic Habits](../life-and-happiness/atomic-habits-four-laws.md)).
 
 Skip Git and a code editor on day one for someone who has barely used a chat app. Add them when there is something worth saving.
-
-Source: my own idea.

@@ -10,4 +10,4 @@ Charlie Munger: "In my whole life, I have known no wise people (over a broad sub
 - Skim, speed read, and jump around. Stop when a book stops pulling you in.
 - When an idea sparks a thought of your own, write it down.
 
-Source: Charlie Munger, in Peter Kaufman (ed.), Poor Charlie's Almanack (2005), quoted by [Farnam Street](https://fs.blog/charlie-munger-recommended-books/). Naval Ravikant, ["Learn to Love to Read"](https://www.navalmanack.com/almanack-of-naval-ravikant/learn-to-love-to-read) and ["Find a Position of Leverage"](https://www.navalmanack.com/almanack-of-naval-ravikant/find-a-position-of-leverage), in The Almanack of Naval Ravikant. The golden nuggets and the spark framing are mine.
+Source: Charlie Munger, in Peter Kaufman (ed.), Poor Charlie's Almanack (2005), quoted by [Farnam Street](https://fs.blog/charlie-munger-recommended-books/). Naval Ravikant, ["Learn to Love to Read"](https://www.navalmanack.com/almanack-of-naval-ravikant/learn-to-love-to-read) and ["Find a Position of Leverage"](https://www.navalmanack.com/almanack-of-naval-ravikant/find-a-position-of-leverage), in The Almanack of Naval Ravikant.

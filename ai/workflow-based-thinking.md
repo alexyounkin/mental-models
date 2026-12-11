@@ -7,4 +7,4 @@ Split each job into the small actions an agent can do. "Hire an editor" is a rol
 - For each action, ask: can an agent do it, help with it, or not touch it yet?
 - Give agents the actions they can do. People keep the judgment calls and the review.
 
-Source: Alex Hormozi made the point about AI-first businesses in [an Instagram reel](https://www.instagram.com/reel/DWKLLqtEraQ/). The action-by-action split is my framing.
+Source: Alex Hormozi made the point about AI-first businesses in [an Instagram reel](https://www.instagram.com/reel/DWKLLqtEraQ/).

@@ -9,4 +9,4 @@ The tells that make writing read like AI, and how to remove them. Slop makes thi
 - Name the actor. "The team fixed it that week" beats "a fix emerged."
 - Swap a big claim for the fact that proves it.
 
-Source: my own rule set, built on three open ones: [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing), [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop), and [eric-tramel/slop-guard](https://github.com/eric-tramel/slop-guard).
+Source: built on three open rule sets: [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing), [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop), and [eric-tramel/slop-guard](https://github.com/eric-tramel/slop-guard).

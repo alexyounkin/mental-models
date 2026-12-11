@@ -7,4 +7,6 @@ Every strategy has trade-offs. Understand them and pick what works for you perso
 - Pick the one whose trade-offs fit your goals, your time, and your nerves.
 - Stick with it long enough to judge it. Don't switch after one bad month.
 
-Source: my own idea. Not financial advice. See also [tradeoffs, not solutions](../thinking/tradeoffs-not-solutions.md).
+Not financial advice.
+
+Related: [tradeoffs, not solutions](../thinking/tradeoffs-not-solutions.md).

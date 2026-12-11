@@ -7,5 +7,3 @@ Get an expert's rules out of their head and into the agent's context. An agent k
 - Write it in their words. Keep hard rules apart from preferences.
 - Test it: give the doc and one real case to a fresh chat. If the result matches how the expert would do it, the doc works.
 - Update the doc each time a correction shows a new rule.
-
-Source: my own idea.

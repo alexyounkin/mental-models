@@ -7,4 +7,4 @@ Track each step of the formula so you can see what to do more of. A missing poin
 - Funnel: clicks, opt-ins, calls booked, calls showed, sales.
 - Money: first sale price, lifetime revenue per customer, gross margin, cash per customer in 30 days, fixed costs.
 
-Source: Alex Hormozi's Metrics constraint (see [constraint diagnosis](constraint-diagnosis.md)). The field list is my own.
+Source: Alex Hormozi's Metrics constraint (see [constraint diagnosis](constraint-diagnosis.md)).
