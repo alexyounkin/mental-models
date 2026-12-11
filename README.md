@@ -78,6 +78,7 @@
 - [Give, give, give, ask](business/give-give-give-ask.md)
 - [Aligned incentives](business/aligned-incentives.md)
 - [You can't change people](business/you-cant-change-people.md)
+- [Integrity, intelligence, energy](business/integrity-intelligence-energy.md)
 - [Maker's vs manager's schedule](business/makers-vs-managers-schedule.md)
 - [Light vs deep work blocks](business/light-vs-deep-work-blocks.md)
 - [Every business has shit](business/every-business-has-shit.md)
@@ -118,6 +119,7 @@
 - [Mouth tape for sleep](health/mouth-tape-for-sleep.md)
 - [Protein and fiber max](health/protein-and-fiber-max.md)
 - [The core 4 supplements](health/the-core-4-supplements.md)
+- [The right friends](health/the-right-friends.md)
 
 ## License
 
