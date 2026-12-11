@@ -1,5 +1,13 @@
 # Mental models
 
+These are the mental models I use, and they're all subject to change.
+
+A mental model is anything that pushes you toward your goal, so it starts with [being clear](life-and-happiness/begin-with-the-end-in-mind.md) on [what you want](life-and-happiness/anti-vision.md). Once you know that, "optimal" makes more sense than "good" or "bad", because every choice has trade-offs.
+
+You're already looking for these every time you scroll. So make this repo your own: remove some, add your own. When a YouTube video or a reel shows you a model you like, give it to your AI and save it wherever you keep notes: a folder on your desktop, GitHub, Google Drive, your notes app.
+
+In the end, these are words on a screen meant to trigger something useful. What matters is that you act on them and keep what works for you and what you can stick with.
+
 ## AI and building
 
 - [The four outcomes](ai/the-four-outcomes.md)
@@ -94,6 +102,8 @@
 ## Life and happiness
 
 - [Naval's almanack](life-and-happiness/navals-almanack.md)
+- [Begin with the end in mind](life-and-happiness/begin-with-the-end-in-mind.md)
+- [Anti-vision](life-and-happiness/anti-vision.md)
 - [Happiness is a skill you train](life-and-happiness/happiness-is-a-skill.md)
 - [Desire loop and shiny objects](life-and-happiness/desire-loop-and-shiny-objects.md)
 - [Atomic Habits four laws](life-and-happiness/atomic-habits-four-laws.md)
@@ -123,4 +133,4 @@
 
 ## License
 
-License: TBD.
+Text is licensed under [CC BY 4.0](LICENSE), and any code under [MIT](LICENSE-CODE). Quotes and ideas from other people stay with their owners and are credited in each file.

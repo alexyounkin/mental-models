@@ -8,5 +8,4 @@ Before you say a task needs a person, ask why AI can't do it. Try it at the edge
 - Fix the setup and try again before you give up on it.
 - Try again when a new model comes out. Last month's limit may be gone.
 
-<!-- TODO: confirm the exact YC video. Likely "The Most AI-Pilled CEO We Know" (Lightcone, Pedro Franceschi): https://www.ycombinator.com/library/RB-the-most-ai-pilled-ceo-we-know, also https://youtu.be/mPAHvz8kW24 -->
-Source: Y Combinator, [Lightcone podcast](https://www.ycombinator.com/library/carousel/Lightcone%20Podcast).
+Source: Y Combinator, Lightcone podcast, ["The Most AI-Pilled CEO We Know"](https://www.ycombinator.com/library/RB-the-most-ai-pilled-ceo-we-know), with Pedro Franceschi.

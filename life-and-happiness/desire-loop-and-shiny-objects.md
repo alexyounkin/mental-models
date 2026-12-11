@@ -7,6 +7,7 @@ A desire can be big, or as small as you want it to be. It can be wanting it to b
 ## How to use it
 - Before a new goal, ask: am I willing to be unhappy until I get this?
 - Pick a few desires on purpose, and drop the rest.
+- Know what you want first. See [begin with the end in mind](begin-with-the-end-in-mind.md) and [anti-vision](anti-vision.md).
 - Catch the small ones too: "I wish it were summer" is a desire.
 - When a new shiny idea shows up, write it down and park it. Finish what you started.
 
