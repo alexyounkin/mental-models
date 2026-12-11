@@ -103,6 +103,8 @@
 - [Envy](life-and-happiness/envy.md)
 - [What drives people](life-and-happiness/what-drives-people.md)
 - [Long-term games with long-term people](life-and-happiness/long-term-games-with-long-term-people.md)
+- [Weather doesn't decide your mindset](life-and-happiness/weather-doesnt-decide-your-mindset.md)
+- [There is only the present](life-and-happiness/there-is-only-the-present.md)
 
 ## Health
 
