@@ -9,3 +9,5 @@ The right friends are key for health. The people around you are a health pillar,
 - Add people to the other basics. See [the pillars of health](the-pillars-of-health.md).
 
 Related: the Harvard Study of Adult Development, as told by Robert Waldinger in his TED talk ["What makes a good life?"](https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness) (2015). His main finding: good relationships keep us happier and healthier.
+
+Not medical advice.
