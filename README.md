@@ -34,6 +34,7 @@ In the end, these are words on a screen meant to trigger something useful. What 
 
 ## Thinking and decisions
 
+- [Munger's latticework of mental models](thinking/mungers-latticework.md)
 - [First principles](thinking/first-principles.md)
 - [Inversion and the pre-mortem](thinking/inversion-and-pre-mortem.md)
 - [Second-order effects](thinking/second-order-effects.md)
@@ -43,7 +44,6 @@ In the end, these are words on a screen meant to trigger something useful. What 
 - [Weighted decision matrix (moral algebra)](thinking/weighted-decision-matrix.md)
 - [Feynman clarity test](thinking/feynman-clarity-test.md)
 - [Simple, not simpler](thinking/simple-not-simpler.md)
-- [Munger's latticework](thinking/mungers-latticework.md)
 - [Biases and fallacies (bulk resource)](thinking/biases-and-fallacies.md)
 - [Branson's 4-step decisions](thinking/bransons-4-step-decisions.md)
 - [Tradeoffs, not solutions](thinking/tradeoffs-not-solutions.md)
