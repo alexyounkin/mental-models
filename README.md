@@ -34,7 +34,7 @@ In the end, these are words on a screen meant to trigger something useful. What 
 
 ## Thinking and decisions
 
-- [Munger's latticework of mental models](thinking/mungers-latticework.md)
+- [Charlie Munger's latticework of mental models](thinking/mungers-latticework.md)
 - [First principles](thinking/first-principles.md)
 - [Inversion and the pre-mortem](thinking/inversion-and-pre-mortem.md)
 - [Second-order effects](thinking/second-order-effects.md)

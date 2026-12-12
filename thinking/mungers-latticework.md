@@ -1,6 +1,6 @@
-# Munger's latticework of mental models
+# Charlie Munger's latticework of mental models
 
-You can't get wise from isolated facts. Munger's point is that you hang what you learn on a latticework of the big models from the major fields, like math, engineering, biology, psychology, economics, and accounting, and you use several of them together on one problem. "To the man with only a hammer, every problem looks like a nail." He said 80 or 90 important models carry about 90% of the load.
+You can't get wise from isolated facts. Charlie Munger's point is that you hang what you learn on a latticework of the big models from the major fields, like math, engineering, biology, psychology, economics, and accounting, and you use several of them together on one problem. "To the man with only a hammer, every problem looks like a nail." He said 80 or 90 important models carry about 90% of the load.
 
 ## How to use it
 - Run a decision through models from several fields, not just the one you know best.
